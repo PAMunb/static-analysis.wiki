@@ -1,7 +1,7 @@
-ASTParser.newParser(AST.JLS4);
-parser.setKind(OPTION);
-parser.setSource(File);
-parser.createAST(null) return a CompilationUnit
+ASTParser.newParser(AST.JLS4);\\
+parser.setKind(OPTION);\\
+parser.setSource(File);\\
+parser.createAST(null) return a CompilationUnit.\\
 
 
 ### File:
